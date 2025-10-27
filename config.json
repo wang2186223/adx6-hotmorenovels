@@ -1,10 +1,10 @@
 {
   "site": {
-    "name": "GoodLuckArk",
+    "name": "HotMoreNovels",
     "description": "Free Werewolf Novels for American Women",
-    "url": "https://www.goodluckark.com",
+    "url": "https://www.hotmorenovels.com",
     "language": "en-US",
-    "author": "GoodLuckArk Team"
+    "author": "HotMoreNovels Team"
   },
   "build": {
     "source_path": "source",
@@ -16,7 +16,7 @@
   "seo": {
     "keywords": ["werewolf novels", "free novels", "romance novels", "shifter books", "paranormal romance"],
     "description_template": "Read {title} by {author} - Free werewolf novel online. {description}",
-    "title_template": "{title} - {author} | GoodLuckArk Free Novels"
+    "title_template": "{title} - {author} | HotMoreNovels Free Novels"
   },
   "analytics": {
     "google_analytics_id": "G-XXXXXXXXXX",
